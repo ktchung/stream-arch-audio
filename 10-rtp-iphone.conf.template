@@ -1,0 +1,24 @@
+context.modules = [
+    {   name = libpipewire-module-rtp-sink
+        args = {
+            destination.ip = "${IPHONE_IP}"
+            destination.port = 5004
+            net.mtu = 1280
+            net.ttl = 1
+            sess.name = "Arch Audio"
+            sess.min-ptime = 5
+            sess.max-ptime = 10
+            audio.rate = 48000
+            audio.channels = 2
+            audio.position = [ FL FR ]
+            stream.props = {
+                node.name = "rtp-iphone"
+                node.description = "RTP to iPhone"
+                media.class = "Audio/Sink"
+                node.suspend-on-idle = false
+                priority-session = 2000
+                priority-driver = 2000
+            }
+        }
+    }
+]

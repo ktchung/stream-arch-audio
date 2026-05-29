@@ -1,0 +1,7 @@
+v=0
+o=- 0 0 IN IP4 ${ARCH_IP}
+s=Arch
+c=IN IP4 ${IPHONE_IP}
+t=0 0
+m=audio 5004 RTP/AVP 127
+a=rtpmap:127 L16/48000/2
